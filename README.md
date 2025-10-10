@@ -121,3 +121,4 @@ To run this project locally, follow these steps:
 Contributions are welcome! Please fork the repository and create a pull request with your changes. Make sure to update tests as appropriate.
 
 
+# AlumniRelations
